@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225240066
+# Name:Kamali V
+# Date:27.11.2026
 
 
 # AIM:
@@ -40,6 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="926" height="737" alt="image" src="https://github.com/user-attachments/assets/98694f0f-48ec-4f39-944c-047d8a20941c" />
 
 
 
@@ -59,6 +60,9 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="912" height="643" alt="image" src="https://github.com/user-attachments/assets/0ac0cdfe-b86e-491f-a7f9-ef986bcbc5ca" />
+
+
 
 
 # COMMUNICTION DIAGRAM:
@@ -68,6 +72,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="902" height="697" alt="image" src="https://github.com/user-attachments/assets/4e3140ae-3e73-41ff-b66f-9c34fbaaae01" />
 
 
 # PACKAGE DIAGRAM:
@@ -80,6 +85,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="872" height="580" alt="image" src="https://github.com/user-attachments/assets/af9dcaa1-1643-4773-ba98-1250c512e9e3" />
 
 
 
@@ -98,6 +104,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="812" height="937" alt="image" src="https://github.com/user-attachments/assets/801c6d2a-177a-4562-a984-1437dd0605e4" />
 
 
 
@@ -119,6 +126,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="908" height="777" alt="image" src="https://github.com/user-attachments/assets/94ab020a-3ad9-4b89-8cf6-943cba8422bd" />
 
 
 
